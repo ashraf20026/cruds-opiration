@@ -1,0 +1,20 @@
+# Normalize line endings
+
+# النصوص العادية
+
+* text=auto
+
+# HTML و CSS و JS
+
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+
+# الصور والملفات الثنائية
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary

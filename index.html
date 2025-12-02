@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2 class="animated-title text-center my-4">Welcome to My Products</h2>
+
+<div class="container py-5 glass-box oval-box">
+    <div class="row">
+        <div class="col-12 col-lg-9 mx-auto">
+            <label for="productName" class="text-white">Product Name</label>
+            <input id="productName" type="text" oninput="validateProductName()" class="form-control" placeholder="Enter product name">
+
+            <label for="productCategory" class="text-white">Product Category</label>
+            <input id="productCategory" type="text" oninput="validateProductCategory()" class="form-control" placeholder="Enter category">
+
+            <label for="productPrice" class="text-white">Product Price</label>
+            <input id="productPrice" type="text" oninput="validateProductPrice()" class="form-control" placeholder="100 - 10000">
+
+            <label for="productDescription" class="text-white">Product Description</label>
+            <textarea id="productDescription" class="form-control my-2" placeholder="Enter description"></textarea>
+
+            <button id="Update" onclick="saveUpdate()" class="btn btn-warning m-3 w-25 d-none">Update Product</button>
+            <button id="Add" onclick="addProduct()" class="btn btn-success m-3 w-25">Add Product</button>
+            <button onclick="clearForm()" class="btn btn-secondary m-3 w-25">Reset</button>
+        </div>
+
+        <input type="text" oninput="SearchByName(this.value)" id="search" class="form-control w-75 mx-auto my-3" placeholder="Search product">
+
+        <div class="table-responsive w-75 mx-auto">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Index</th>
+                        <th>Product Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Description</th>
+                        <th>Update</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="myTable"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+    
+
+<script src="js/main.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

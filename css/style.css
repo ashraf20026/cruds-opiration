@@ -1,0 +1,125 @@
+/* Body & Background */
+
+body {
+    background: linear-gradient(135deg, #d43838d5 0%, #1631c9e3 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+h2 {
+    border-radius: 10px;
+}
+.animated-title {
+    width: 70%;
+    font-family: monospace;
+    margin: auto;
+    font-size: 2.5rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, #4facfe36, #00f1fe42, #436ae9b9, #f9235167);
+    background-size: 300% 300%;
+    animation: gradientMove 3s ease infinite;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Animate  */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/*Glass Box Container*/
+
+.glass-box {
+    background: rgba(223, 174, 174, 0);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    padding: 30px;
+    transition: transform 0.3s ease;
+}
+
+.glass-box:hover {
+    transform: scale(1.02);
+}
+
+/*input Fields*/
+input.form-control, textarea.form-control {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 15px;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+input.form-control:focus, textarea.form-control:focus {
+    border: 1px solid #00f2fe;
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.6);
+    color: #fff;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Table Glass Effect */
+table {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    overflow: hidden;
+    color: #fff;
+    transition: transform 0.3s ease;
+}
+
+table:hover {
+    transform: scale(1.01);
+}
+
+/* Table Headers */
+
+table thead th {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+/* Table Rows */
+
+table tbody tr {
+    transition: background 0.3s ease;
+}
+
+table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Validation Classes*/
+.is-valid {
+    border-color: #081f15 !important;
+    box-shadow: 0 0 5px #00ff90;
+}
+
+.is-invalid {
+    border-color: #ff4c4c !important;
+    box-shadow: 0 0 5px #ff4c4c;
+    color: #fff;
+}
+
+/* Row Hover */
+table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: scale(1.02);
+    transition: all 0.3s ease;
+}
+
+
